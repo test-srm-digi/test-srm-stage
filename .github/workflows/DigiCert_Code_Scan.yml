@@ -1,4 +1,4 @@
-# digicert-scan-template-version: 1
+# digicert-scan-template-version: 2
 name: DigiCert Code Scan
 
 on:
@@ -38,7 +38,7 @@ jobs:
       security-events: read
     steps:
       - if: inputs['registration-only'] != 'true'
-        uses: digicert/digicert-code-monitoring-action@13fd9be957f90f0f45812eaeb098c4c76edb23d5
+        uses: digicert/digicert-code-monitoring-action@master
         with:
           host: "https://exact-sandbar-cornball.ngrok-free.dev"
           api-key: ${{ secrets.STAGEAZ_API_KEY }}
